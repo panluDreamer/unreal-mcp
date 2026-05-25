@@ -1,0 +1,4 @@
+1、如果报错heap溢出，设置内存大小8192
+2、npm run build
+
+相比原始mcp工程，修改了package.json, 把 package.json 里的 build 脚本改成跨平台的 Node.js 命令

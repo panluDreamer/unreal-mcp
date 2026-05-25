@@ -13,8 +13,9 @@
     "noUnusedParameters": false,
     "preserveWatchOutput": true,
     "strictNullChecks": true,
-    "module": "commonjs",
-    "target": "es2015",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "target": "es2022",
     "resolveJsonModule": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true
